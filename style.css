@@ -1,0 +1,5 @@
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,Segoe UI,Roboto,sans-serif;background:#0f1115;color:#e7e9ee}
+header,main,footer{max-width:760px;margin:0 auto;padding:24px}header{padding-top:40px}
+h1{font-size:28px;margin:0 0 6px}h2{margin-top:32px;font-size:20px}a{color:#7cc4ff}
+nav a{margin-right:16px}.muted{color:#9aa3b2;font-size:14px}.card{background:#171a21;border:1px solid #262b36;border-radius:12px;padding:16px 20px;margin:16px 0}
+footer{border-top:1px solid #262b36;margin-top:40px}
