@@ -1,0 +1,9 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Conectando ao painel…</title>
+<style>body{font:16px system-ui;background:#0f1115;color:#e7e9ee;display:grid;place-items:center;height:100vh;margin:0}a{color:#7cc4ff}</style></head>
+<body><p>Voltando para o Painel Redes Canais neste computador… <br><a id="l" href="#">Se não abrir sozinho, clique aqui.</a></p>
+<script>
+// Repassa o retorno do login do TikTok (code/state) para o painel local do proprietário.
+var alvo = "http://localhost:8790/tiktok/callback" + window.location.search;
+document.getElementById("l").href = alvo;
+window.location.replace(alvo);
+</script></body></html>
